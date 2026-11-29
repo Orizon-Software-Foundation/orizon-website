@@ -139,6 +139,11 @@
       border-left: 2px solid #d97a2b;
       margin-bottom: 4px;
     }
+
+
+    .geninfo p {
+    margin: 0.5px 0;
+}
     @media (max-width: 600px) {
       .wrap { padding: 20px 16px; }
       h1 { font-size: 1.5em; }
@@ -158,48 +163,51 @@
     <a href="#projects">projects</a>
     <a href="#websites">websites & services</a>
     <a href="#umbrella">bring your project</a>
-    <a href="#git">git</a>
-    <a href="#contact">contact</a>
+    <a href="#geninfo">general information</a>
   </div>
 
   <!-- mission -->
   <h2>what we do</h2>
-  <p>The Orizon Software Foundation is a small non-profit that maintains infrastructure libraries, developer tooling, and reference implementations for open protocols. We believe software should be free, open source, and reliable. No user should have to worry about spyware or malware with software that is free to use, free to modify, free to inspect.</p>
+  <p>The Orizon Software Foundation is a small non-profit that maintains infrastructure libraries, developer tooling, and reference implementations for open protocols. We believe software should be free, open source, and reliable. No user should have to worry about spyware or malware with software that is free to use, free to modify, and free to inspect.</p>
 
   <blockquote>
     "Free software is a matter of liberty, not price. To understand the concept, you should think of 'free' as in 'free speech,' not as in 'free beer.'"
     <br>- Richard Stallman
   </blockquote>
 
-  <p>We don't take venture funding. We don't have a blockchain strategy. We write C, Assembly, Rust, and Python, and we ship code that runs on hardware you probably own.</p>
+  <p>We have no shareholders. We don't take venture funding. We don't have a blockchain strategy. We write and ship code that runs on hardware you probably own.</p>
 
   <!-- projects -->
   <h2 id="projects">projects</h2>
-  <p>These are the things we actually maintain:</p>
+  <p>These are our projects (click names for links):</p>
+
+
   <ul class="projects">
     <li>
-      <strong>OSFIX Operating System</strong>
-      <span class="proj-desc">Our FOSS operating system. More coming soon.</span>
+      <strong><a href="https://github.com/Orizon-Software-Foundation/tachtop">tachtop</a></strong>
+      <span class="proj-desc">Our Btop-like topological system viewer.</span>
     </li>
   </ul>
 
   <ul class="projects">
     <li>
-      <strong></strong>
-      <span class="proj-desc">A small HTTP(s) server. More coming soon.</span>
+      <strong><a href="https://github.com/Orizon-Software-Foundation/LibreTTPs">LibreTTP(s)</a></strong>
+      <span class="proj-desc">Our lightweight FOSS HTTP(s) server.</span>
     </li>
   </ul>
+
+  <ul class="projects">
+    <li>
+      <strong><a href="https://github.com/Orizon-Software-Foundation/OSFIX-Operating-System">OSFIX Operating System </a></strong>
+      <span class="proj-desc">Our FOSS Unix-like operating system.</span>
+    </li>
+  </ul>
+
   
   <!-- websites & services -->
   <h2 id="websites">websites & services</h2>
-  <p>Things we host that are not strictly code:</p>
+  <p>Things we host that isn't strictly code:</p>
   <ul class="projects">
-    
-    <li>
-      <strong>alligitor</strong>
-      <span class="proj-desc">Forgejo-based git hosting for foundation projects. Self-hosted, no CI lock-in, mirrors to GitHub. Try it at <a href="https://alligitor.orizonsoftwarefoundation.org/">alligitor.orizonsoftwarefoundation.org</a>.</span>
-    </li>
-    
     <li>
       <strong>dembur</strong>
       <span class="proj-desc">A privacy-respecting search engine. No ads, no data collection, no AI. Try it at <a href="https://search.orizonsoftwarefoundation.org/">search.orizonsoftwarefoundation.org</a>.</span>
@@ -214,45 +222,34 @@
 
   <!-- umbrella / bring your project -->
   <h2 id="umbrella">bring your project under Orizon</h2>
-  <p>A lot of people want to <em>make</em> free software, not join an organization. We get that.</p>
-  <p>Independent FOSS projects can put themselves under the Orizon umbrella while staying fully independent. You keep your own governance, license, repositories, and direction. We simply give you a roof and some useful infrastructure for three years until your project can mature.</p>
+  <p>A lot of people want to <em>make</em> free software, not join an organization. We fully understand that.</p>
+  <p>Independent FOSS projects can put themselves under the Orizon umbrella while staying fully independent. You keep your own governance, license, repositories, and direction. We simply give you a roof and some useful infrastructure for <strong>three years</strong> until your project can mature.</p>
 
   <h3>what you get for three years</h3>
   <ul class="benefits">
-    <li>A free email address under the <code>orizonsoftwarefoundation.org</code> domain</li>
-    <li>Free hosting: up to 120 GB storage, 24 GB RAM, 8 vCores, and 500 Mbps – 1 Gbps networking</li>
+    <li>A free email address under the <code>orizonsoftwarefoundation.org</code> domain (hosted by Zoho)</li>
+    <li>Free hosting: up to 120 GB storage, 24 GB RAM, 8 vCores, and 500 Mbps - 1 Gbps networking</li>
     <li>Optional listing on this website if you prefer visibility</li>
   </ul>
 
   <p>We ensure your project stays yours. Once you're under our umbrella, your project stays fully independent. You can choose to opt out at any time if your experience and/or our services do not meet your standards.</p>
   <p>If this sounds useful, write to <a href="mailto:contact@orizonsoftwarefoundation.org">contact@orizonsoftwarefoundation.org</a> and tell us about your project.</p>
 
-  <!-- git -->
-  <h2 id="git">our Git repositories</h2>
-  <p>Here's where you can view, contribute, and inspect our code:</p>
-  <ul class="projects">
-    <li>
-      <strong><a href="https://github.com/OrizonSoftwareFoundation">GitHub</a></strong>
-        <span class="proj-desc"> Our main repositories & branches.</span><br>
-      <strong><a href="https://alligitor.orizonsoftwarefoundation.org/">Alligitor</a></strong>
-      <span class="proj-desc"> Our Github mirrors, for continuity.</span>
-    </li>
-  </ul>
-  <p style="font-size:0.88em; color:#777;">Most, if not all of our projects are hosted on both GitHub and Alligitor.</p>
 
-  <!-- contact -->
-  <h2 id="contact">contact & chats</h2>
-  <p>
-    <a href="mailto:contact@orizonsoftwarefoundation.org">contact@orizonsoftwarefoundation.org</a><br>
-    <a href="mailto:legal@orizonsoftwarefoundation.org">legal@orizonsoftwarefoundation.org</a><br>
-    <a href="https://fluxer.gg/sfdwaNkv">Our Fluxer room</a>, for planning and discussing
-  </p>
+  <!-- geninfo -->
+<h2 id="geninfo">general information</h2>
+<div class="geninfo">
+  <p>General Email: <a href="mailto:contact@orizonsoftwarefoundation.org">contact@orizonsoftwarefoundation.org</a></p>
+  <p>Legal Email: <a href="mailto:legal@orizonsoftwarefoundation.org">legal@orizonsoftwarefoundation.org</a></p>
+  <p><a href="https://fluxer.gg/sfdwaNkv">Our Fluxer room</a>, for planning and discussing</p>
+  <p><a href="https://github.com/Orizon-Software-Foundation">GitHub</a>, for our git repositories</p>
+</div>
 
   <div class="footer">
     &copy; 2026 Orizon Software Foundation (EUPL 1.2). Site makes no attempt to track you.<br>
-    <span style="font-size:0.9em;">Last updated October 9th, 2026</span>
+    <span style="font-size:0.9em;">Last updated November 29th, 2026</span>
   </div>
 
 </div>
 
-</html>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a624c8adfaeced20',t:'MTc5NTk4ODU2NA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a624c8adfaeced20',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></html>
