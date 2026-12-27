@@ -1,9 +1,9 @@
-# Orizon's Website
+# Rivermont's Website
 
-The official website for the Orizon Software Foundation
+The official website for the Rivermont Software Foundation
 ---
 
-Copyright of the Orizon Software Foundation, licensed under EUPL 1.2
+Copyright of the Rivermont Software Foundation, licensed under EUPL 1.2
 
 ---
 ## Footnote:
